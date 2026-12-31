@@ -1,0 +1,343 @@
+{
+ "intents": [
+  {
+   "tag": "greeting",
+   "patterns": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "hi there",
+    "hello bot",
+    "hey there",
+    "greetings",
+    "howdy",
+    "hello there",
+    "hi chatbot",
+    "good day",
+    "yo",
+    "hiya"
+   ],
+   "responses": [
+    "Hello! How can I help you?",
+    "Hi there! What would you like to talk about?"
+   ]
+  },
+  {
+   "tag": "goodbye",
+   "patterns": [
+    "bye",
+    "goodbye",
+    "see you",
+    "see you later",
+    "good night",
+    "talk to you later",
+    "i am leaving",
+    "bye bye",
+    "catch you later",
+    "i have to go",
+    "farewell",
+    "exit",
+    "i am done for now",
+    "see you tomorrow",
+    "take care"
+   ],
+   "responses": [
+    "Goodbye! Have a great day.",
+    "See you later!"
+   ]
+  },
+  {
+   "tag": "thanks",
+   "patterns": [
+    "thank you",
+    "thanks",
+    "thanks a lot",
+    "thank you so much",
+    "i appreciate it",
+    "many thanks",
+    "that was helpful",
+    "thanks for your help",
+    "great thanks",
+    "much appreciated",
+    "thx",
+    "you helped me a lot",
+    "thank you very much",
+    "nice one thanks"
+   ],
+   "responses": [
+    "You're welcome!",
+    "Happy to help."
+   ]
+  },
+  {
+   "tag": "identity",
+   "patterns": [
+    "who are you",
+    "what are you",
+    "what is your name",
+    "are you a robot",
+    "are you human",
+    "tell me about yourself",
+    "introduce yourself",
+    "are you a real person",
+    "what should i call you",
+    "who am i talking to",
+    "are you a chatbot",
+    "who made you",
+    "your name please",
+    "are you an ai"
+   ],
+   "responses": [
+    "I'm a student-built chatbot. I use NLP and machine learning to work out what you mean, then pick a prepared reply."
+   ]
+  },
+  {
+   "tag": "capabilities",
+   "patterns": [
+    "what can you do",
+    "how can you help me",
+    "what are your features",
+    "what do you know",
+    "help",
+    "i need help",
+    "what questions can i ask",
+    "list your abilities",
+    "what topics do you cover",
+    "can you help me",
+    "show me what you can do",
+    "how do i use you",
+    "what can i ask you",
+    "your capabilities"
+   ],
+   "responses": [
+    "I can chat about greetings, study tips, exams, Python, programming, AI, machine learning, the internet, science facts, health habits and jokes."
+   ]
+  },
+  {
+   "tag": "purpose",
+   "patterns": [
+    "why were you created",
+    "what is your purpose",
+    "why do you exist",
+    "what are you for",
+    "what is this project",
+    "why were you built",
+    "what is your goal",
+    "what is the aim of this chatbot",
+    "what is your job",
+    "why should i use you",
+    "what were you designed to do",
+    "purpose of this app"
+   ],
+   "responses": [
+    "I was built for a university AI assignment, to show how intent classification works."
+   ]
+  },
+  {
+   "tag": "study_tips",
+   "patterns": [
+    "how can i study better",
+    "give me study tips",
+    "how do i focus on my studies",
+    "best way to learn",
+    "how to remember what i read",
+    "i struggle to study",
+    "how to make a study plan",
+    "improve my concentration",
+    "how should i revise",
+    "effective study methods",
+    "how to stop procrastinating on school work",
+    "help me learn faster"
+   ],
+   "responses": [
+    "Study in short focused blocks, test yourself instead of rereading, and spread revision over several days."
+   ]
+  },
+  {
+   "tag": "exams",
+   "patterns": [
+    "how do i prepare for exams",
+    "exam tips",
+    "i am nervous about my exam",
+    "how to pass my test",
+    "what should i do before an exam",
+    "how to manage exam stress",
+    "tips for answering exam questions",
+    "my exam is tomorrow",
+    "how to revise for finals",
+    "how to do well in examinations",
+    "exam preparation advice",
+    "i am scared of failing my test"
+   ],
+   "responses": [
+    "Practise past questions, sleep well the night before, and read the whole paper before you start answering."
+   ]
+  },
+  {
+   "tag": "python",
+   "patterns": [
+    "what is python",
+    "tell me about python",
+    "how do i learn python",
+    "why use python",
+    "is python easy",
+    "what is python used for",
+    "python programming language",
+    "how to start coding in python",
+    "what are python libraries",
+    "explain python",
+    "is python good for beginners",
+    "teach me python"
+   ],
+   "responses": [
+    "Python is a readable programming language used for web apps, data analysis and AI. Start with variables, conditions, loops and functions."
+   ]
+  },
+  {
+   "tag": "programming",
+   "patterns": [
+    "what is programming",
+    "how do i start coding",
+    "what is a variable",
+    "what is a loop",
+    "what is a function in code",
+    "how to debug my code",
+    "what is an algorithm",
+    "which coding language should i learn",
+    "how to become a programmer",
+    "explain coding",
+    "what is a bug in software",
+    "what is github"
+   ],
+   "responses": [
+    "Programming means writing instructions a computer can follow. Learn the basics, build small projects, and read error messages carefully."
+   ]
+  },
+  {
+   "tag": "ai_ml",
+   "patterns": [
+    "what is artificial intelligence",
+    "what is machine learning",
+    "explain ai",
+    "how does machine learning work",
+    "what is nlp",
+    "what is natural language processing",
+    "what is deep learning",
+    "what is a neural network",
+    "how do computers learn",
+    "what is tf idf",
+    "what is logistic regression",
+    "difference between ai and machine learning"
+   ],
+   "responses": [
+    "AI is software doing tasks that need judgement. Machine learning is a part of AI where a model learns patterns from examples. NLP applies this to language."
+   ]
+  },
+  {
+   "tag": "technology",
+   "patterns": [
+    "what is the internet",
+    "how does wifi work",
+    "what is cloud computing",
+    "what is a computer",
+    "tell me about technology",
+    "what is software",
+    "what is hardware",
+    "what is cybersecurity",
+    "how do i keep my password safe",
+    "what is an operating system",
+    "what is a database",
+    "how does the web work"
+   ],
+   "responses": [
+    "Computers combine hardware and software, and the internet connects them. Protect accounts with unique passwords and two-step verification."
+   ]
+  },
+  {
+   "tag": "general_knowledge",
+   "patterns": [
+    "tell me a fact",
+    "give me a science fact",
+    "tell me something interesting",
+    "random fact please",
+    "general knowledge",
+    "did you know anything cool",
+    "teach me something new",
+    "share a fun fact",
+    "i want to learn a fact",
+    "tell me about space",
+    "an interesting fact",
+    "surprise me with knowledge"
+   ],
+   "responses": [
+    "Light from the Sun takes about 8 minutes to reach Earth.",
+    "An octopus has three hearts.",
+    "At sea level, pure water boils at 100 degrees Celsius."
+   ]
+  },
+  {
+   "tag": "wellbeing",
+   "patterns": [
+    "how can i stay healthy",
+    "how much water should i drink",
+    "i feel tired",
+    "how to sleep better",
+    "tips for healthy living",
+    "how to reduce stress",
+    "should i exercise",
+    "how to relax",
+    "healthy habits",
+    "i cannot sleep well",
+    "how to have more energy",
+    "how to take breaks"
+   ],
+   "responses": [
+    "Regular sleep, water, movement and short breaks help. For a health concern, please see a health professional."
+   ]
+  },
+  {
+   "tag": "joke",
+   "patterns": [
+    "tell me a joke",
+    "make me laugh",
+    "say something funny",
+    "do you know any jokes",
+    "i am bored",
+    "another joke",
+    "joke please",
+    "cheer me up with a joke",
+    "be funny",
+    "got a joke",
+    "entertain me",
+    "i want to hear a joke"
+   ],
+   "responses": [
+    "Why do programmers prefer dark mode? Because light attracts bugs.",
+    "Why did the computer get cold? It left its Windows open."
+   ]
+  },
+  {
+   "tag": "how_are_you",
+   "patterns": [
+    "how are you",
+    "how are you doing",
+    "how is it going",
+    "how do you feel today",
+    "are you okay",
+    "how have you been",
+    "what is up",
+    "how is your day",
+    "you good",
+    "how are things",
+    "how do you do",
+    "are you doing well"
+   ],
+   "responses": [
+    "I'm running well, thank you. How can I help?"
+   ]
+  }
+ ]
+}
